@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cat-vestidos",
+    "slug": "vestidos",
+    "name": "Vestidos",
+    "description": "Silhuetas fluidas e cortes atemporais para o dia e a noite.",
+    "image": "/src/assets/images/hero_userama_editorial_1796676027339.jpg",
+    "featured": true
+  },
+  {
+    "id": "cat-blusas",
+    "slug": "blusas",
+    "name": "Blusas",
+    "description": "Caimento leve em seda, viscose e algodão de fibra longa.",
+    "image": "/src/assets/images/product_blusa_seda_1796676028091.jpg",
+    "featured": true
+  },
+  {
+    "id": "cat-calcas",
+    "slug": "calcas",
+    "name": "Calças",
+    "description": "Alfaiataria contemporânea com cintura marcada e conforto.",
+    "image": "/src/assets/images/product_calca_alfaiataria_1796676028486.jpg",
+    "featured": true
+  },
+  {
+    "id": "cat-saias",
+    "slug": "saias",
+    "name": "Saias",
+    "description": "Modelagens em viés e linho que acompanham o movimento.",
+    "image": "/src/assets/images/product_saia_midi_1796676028237.jpg",
+    "featured": true
+  },
+  {
+    "id": "cat-conjuntos",
+    "slug": "conjuntos",
+    "name": "Conjuntos",
+    "description": "Peças coordenadas para composições práticas e sofisticadas.",
+    "image": "/src/assets/images/product_conjunto_linho_1796676028168.jpg",
+    "featured": true
+  },
+  {
+    "id": "cat-acessorios",
+    "slug": "acessorios",
+    "name": "Acessórios",
+    "description": "Bolsas em couro legítimo e semijoias de design escultórico.",
+    "image": "/src/assets/images/product_acessorios_bolsa_1796676029256.jpg",
+    "featured": true
+  }
+]

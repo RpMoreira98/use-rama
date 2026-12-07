@@ -1,0 +1,284 @@
+[
+  {
+    "id": "usr-001",
+    "slug": "vestido-midi-seda-atelier",
+    "name": "Vestido Midi Seda Atelier",
+    "category": "vestidos",
+    "categoryLabel": "Vestidos",
+    "price": 489.9,
+    "description": "Vestido midi em crepe de seda com decote sutil em V, mangas longas de punho macio e caimento fluido que valoriza a silhueta com naturalidade.",
+    "composition": "100% Seda Pura com forro em viscose respirável",
+    "care": "Lavagem delicada à mão em água fria. Secar à sombra.",
+    "images": [
+      "/src/assets/images/hero_userama_editorial_1796676027339.jpg",
+      "/src/assets/images/product_saia_midi_1796676028237.jpg"
+    ],
+    "sizes": ["PP", "P", "M", "G", "GG"],
+    "colors": [
+      { "name": "Rosa Antigo", "hex": "#B78F98" },
+      { "name": "Taupe Natural", "hex": "#9A8B84" }
+    ],
+    "featured": true,
+    "isNew": true,
+    "stock": 14,
+    "createdAt": "2026-12-01T10:00:00Z"
+  },
+  {
+    "id": "usr-002",
+    "slug": "blusa-drapeada-crepe-rose",
+    "name": "Blusa Drapeada Crepe Rosé",
+    "category": "blusas",
+    "categoryLabel": "Blusas",
+    "price": 279.9,
+    "description": "Blusa com decote degagê suave, ombros levemente franzidos e punhos abotoados. Ideal para transitar entre o escritório e ocasiões noturnas.",
+    "composition": "72% Acetato, 28% Viscose",
+    "care": "Lavar em ciclo delicado dentro de saquinho protetor.",
+    "images": [
+      "/src/assets/images/product_blusa_seda_1796676028091.jpg",
+      "/src/assets/images/hero_userama_editorial_1796676027339.jpg"
+    ],
+    "sizes": ["PP", "P", "M", "G"],
+    "colors": [
+      { "name": "Blush Rosé", "hex": "#F1D8DF" },
+      { "name": "Off-White", "hex": "#F5EFEA" }
+    ],
+    "featured": true,
+    "isNew": true,
+    "stock": 18,
+    "createdAt": "2026-11-28T14:30:00Z"
+  },
+  {
+    "id": "usr-003",
+    "slug": "calca-alfaiataria-pregas-espresso",
+    "name": "Calça Alfaiataria Pregas Espresso",
+    "category": "calcas",
+    "categoryLabel": "Calças",
+    "price": 399.9,
+    "description": "Calça pantalona de cintura alta com pregas frontais profundas, bolsos faca e fechamento invisível por colchetes. Estrutura impecável e toque macio.",
+    "composition": "65% Viscose, 32% Linho, 3% Elastano",
+    "care": "Passar a ferro em temperatura branda pelo avesso.",
+    "images": [
+      "/src/assets/images/product_calca_alfaiataria_1796676028486.jpg",
+      "/src/assets/images/product_conjunto_linho_1796676028168.jpg"
+    ],
+    "sizes": ["36", "38", "40", "42", "44"],
+    "colors": [
+      { "name": "Taupe Espresso", "hex": "#7D6A62" },
+      { "name": "Areia", "hex": "#C7B8AC" }
+    ],
+    "featured": true,
+    "isNew": true,
+    "stock": 12,
+    "createdAt": "2026-11-26T09:15:00Z"
+  },
+  {
+    "id": "usr-004",
+    "slug": "saia-midi-acetinada-champagne",
+    "name": "Saia Midi Acetinada Champagne",
+    "category": "saias",
+    "categoryLabel": "Saias",
+    "price": 329.9,
+    "description": "Saia midi cortada no viés em cetim fosco de toque sedoso. Cós anatômico que abraça a cintura sem marcar e movimento leve ao caminhar.",
+    "composition": "96% Viscose Acetinada, 4% Elastano",
+    "care": "Lavagem manual. Não torcer.",
+    "images": [
+      "/src/assets/images/product_saia_midi_1796676028237.jpg",
+      "/src/assets/images/product_blusa_seda_1796676028091.jpg"
+    ],
+    "sizes": ["PP", "P", "M", "G"],
+    "colors": [
+      { "name": "Champagne Blush", "hex": "#E3C7BE" },
+      { "name": "Cacau Suave", "hex": "#8A766E" }
+    ],
+    "featured": true,
+    "isNew": true,
+    "stock": 10,
+    "createdAt": "2026-11-24T11:00:00Z"
+  },
+  {
+    "id": "usr-005",
+    "slug": "conjunto-colete-calca-linho-areia",
+    "name": "Conjunto Colete & Calça Linho",
+    "category": "conjuntos",
+    "categoryLabel": "Conjuntos",
+    "price": 599.9,
+    "originalPrice": 679.9,
+    "description": "Conjunto de alfaiataria em linho misto composto por colete estruturado com botões em madrepérola e calça reta de caimento alongado.",
+    "composition": "55% Linho, 45% Viscose",
+    "care": "Lavagem a seco ou ciclo delicado. Passar com vapor.",
+    "images": [
+      "/src/assets/images/product_conjunto_linho_1796676028168.jpg",
+      "/src/assets/images/product_calca_alfaiataria_1796676028486.jpg"
+    ],
+    "sizes": ["P", "M", "G", "GG"],
+    "colors": [
+      { "name": "Areia Taupe", "hex": "#C2B4A6" },
+      { "name": "Mineral Escuro", "hex": "#594B45" }
+    ],
+    "featured": true,
+    "isNew": false,
+    "stock": 8,
+    "createdAt": "2026-11-20T16:40:00Z"
+  },
+  {
+    "id": "usr-006",
+    "slug": "bolsa-estruturada-couro-blush",
+    "name": "Bolsa Estruturada Couro Blush",
+    "category": "acessorios",
+    "categoryLabel": "Acessórios",
+    "price": 549.9,
+    "description": "Bolsa de mão e ombro confeccionada em couro bovino texturizado com fecho metálico dourado fosco, alça removível e divisória interna forrada.",
+    "composition": "100% Couro Legítimo; forro em algodão sarjado",
+    "care": "Limpar com pano seco macio e guardar no saquinho protetor.",
+    "images": [
+      "/src/assets/images/product_acessorios_bolsa_1796676029256.jpg"
+    ],
+    "sizes": ["Único"],
+    "colors": [
+      { "name": "Blush Pó", "hex": "#D9B9B8" },
+      { "name": "Café", "hex": "#4E403B" }
+    ],
+    "featured": true,
+    "isNew": true,
+    "stock": 7,
+    "createdAt": "2026-11-18T13:20:00Z"
+  },
+  {
+    "id": "usr-007",
+    "slug": "vestido-evase-linho-mineral",
+    "name": "Vestido Evasê Linho Mineral",
+    "category": "vestidos",
+    "categoryLabel": "Vestidos",
+    "price": 439.9,
+    "description": "Vestido de comprimento midi com modelagem evasê limpa, alças ajustáveis e bolsos embutidos discretos nas laterais.",
+    "composition": "70% Linho, 30% Algodão Orgânico",
+    "care": "Lavar em água fria e secar naturalmente.",
+    "images": [
+      "/src/assets/images/hero_userama_editorial_1796676027339.jpg"
+    ],
+    "sizes": ["PP", "P", "M", "G"],
+    "colors": [
+      { "name": "Malva Mineral", "hex": "#A98990" },
+      { "name": "Cru", "hex": "#EFE6E0" }
+    ],
+    "featured": false,
+    "isNew": false,
+    "stock": 11,
+    "createdAt": "2026-11-14T10:00:00Z"
+  },
+  {
+    "id": "usr-008",
+    "slug": "camisa-minimalista-algodao-pima",
+    "name": "Camisa Minimalista Algodão Pima",
+    "category": "blusas",
+    "categoryLabel": "Blusas",
+    "price": 259.9,
+    "description": "Camisa de corte reto com carcela oculta, gola clássica desestruturada e toque ultra macio em algodão pima de alta gramatura.",
+    "composition": "100% Algodão Pima Peruano",
+    "care": "Lavar na máquina em ciclo suave até 30°C.",
+    "images": [
+      "/src/assets/images/product_blusa_seda_1796676028091.jpg"
+    ],
+    "sizes": ["PP", "P", "M", "G", "GG"],
+    "colors": [
+      { "name": "Quartzo", "hex": "#F1D8DF" },
+      { "name": "Branco Pérola", "hex": "#FAF6F4" }
+    ],
+    "featured": false,
+    "isNew": false,
+    "stock": 20,
+    "createdAt": "2026-11-10T15:10:00Z"
+  },
+  {
+    "id": "usr-009",
+    "slug": "calca-reta-cintura-alta-linho",
+    "name": "Calça Reta Cintura Alta Linho",
+    "category": "calcas",
+    "categoryLabel": "Calças",
+    "price": 369.9,
+    "description": "Modelagem reta clássica com passantes alongados e barra italiana discreta. Perfeita para combinar com sandálias minimalistas ou mocassins.",
+    "composition": "58% Linho, 42% Liocel",
+    "care": "Lavar à mão ou ciclo delicado.",
+    "images": [
+      "/src/assets/images/product_calca_alfaiataria_1796676028486.jpg"
+    ],
+    "sizes": ["36", "38", "40", "42"],
+    "colors": [
+      { "name": "Cacau", "hex": "#6E5D56" },
+      { "name": "Fendi", "hex": "#B7AAA3" }
+    ],
+    "featured": false,
+    "isNew": false,
+    "stock": 9,
+    "createdAt": "2026-11-06T12:00:00Z"
+  },
+  {
+    "id": "usr-010",
+    "slug": "saia-pareo-viscose-fluida",
+    "name": "Saia Pareô Viscose Fluida",
+    "category": "saias",
+    "categoryLabel": "Saias",
+    "price": 289.9,
+    "originalPrice": 339.9,
+    "description": "Saia envelope com amarração lateral ajustável e fenda sutil. Caimento fresco e versátil para produções diurnas e viagens.",
+    "composition": "100% Viscose Certificada",
+    "care": "Lavar à mão com sabão neutro.",
+    "images": [
+      "/src/assets/images/product_saia_midi_1796676028237.jpg"
+    ],
+    "sizes": ["P", "M", "G"],
+    "colors": [
+      { "name": "Rosé Champagne", "hex": "#E6CBC3" },
+      { "name": "Taupe", "hex": "#9A8B84" }
+    ],
+    "featured": false,
+    "isNew": false,
+    "stock": 15,
+    "createdAt": "2026-11-02T09:45:00Z"
+  },
+  {
+    "id": "usr-011",
+    "slug": "conjunto-regata-saia-tricot-leve",
+    "name": "Conjunto Regata & Pantalona Linho",
+    "category": "conjuntos",
+    "categoryLabel": "Conjuntos",
+    "price": 549.9,
+    "description": "Dupla coordenada em tecido leve respirável com textura natural, unindo praticidade e elegância monocromática.",
+    "composition": "60% Linho, 40% Modal",
+    "care": "Lavar separadamente em ciclo delicado.",
+    "images": [
+      "/src/assets/images/product_conjunto_linho_1796676028168.jpg"
+    ],
+    "sizes": ["P", "M", "G"],
+    "colors": [
+      { "name": "Linho Cru", "hex": "#D2C5B8" },
+      { "name": "Taupe Escuro", "hex": "#665852" }
+    ],
+    "featured": false,
+    "isNew": false,
+    "stock": 6,
+    "createdAt": "2026-10-28T18:00:00Z"
+  },
+  {
+    "id": "usr-012",
+    "slug": "argola-escultural-banho-ouro",
+    "name": "Brinco Argola Escultural Ouro 18k",
+    "category": "acessorios",
+    "categoryLabel": "Acessórios",
+    "price": 179.9,
+    "description": "Par de argolas orgânicas com acabamento fosco acetinado e pino hipoalergênico. Leves para uso prolongado e fáceis de combinar.",
+    "composition": "Liga metálica nobre com banho de Ouro 18k (10 milésimos)",
+    "care": "Evitar contato direto com perfumes e guardar em local seco.",
+    "images": [
+      "/src/assets/images/product_acessorios_bolsa_1796676029256.jpg"
+    ],
+    "sizes": ["Único"],
+    "colors": [
+      { "name": "Ouro Acetinado", "hex": "#C9A86A" }
+    ],
+    "featured": false,
+    "isNew": true,
+    "stock": 22,
+    "createdAt": "2026-10-25T11:30:00Z"
+  }
+]
