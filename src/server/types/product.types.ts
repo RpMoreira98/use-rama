@@ -1,10 +1,4 @@
-export type CategorySlug =
-  | 'vestidos'
-  | 'blusas'
-  | 'calcas'
-  | 'saias'
-  | 'conjuntos'
-  | 'acessorios';
+export type CategorySlug = 'vestidos' | 'sapatos';
 
 export interface ProductColor {
   name: string;
