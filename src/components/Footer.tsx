@@ -88,7 +88,7 @@ export function Footer() {
                 className="inline-flex items-center gap-2 min-h-[44px] px-4 py-2 rounded-md border border-userama-text/30 text-userama-text text-xs font-semibold hover:bg-userama-bg-deep transition-colors"
               >
                 <Instagram size={16} aria-hidden="true" />
-                <span>@userama</span>
+                <span>@useramaa_</span>
               </a>
             </div>
           </div>
