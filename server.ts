@@ -3,11 +3,7 @@ import cors from 'cors';
 import express from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
-import { createServer as createViteServer } from 'vite';
-import {
-  apiErrorHandler,
-  apiNotFoundHandler,
-} from './src/server/middleware/errorHandler.ts';
+import { apiErrorHandler, apiNotFoundHandler } from './src/server/middleware/errorHandler.ts';
 import productRouter from './src/server/routes/product.routes.ts';
 
 async function startServer(): Promise<void> {
@@ -34,6 +30,7 @@ async function startServer(): Promise<void> {
   app.use(apiErrorHandler);
 
   if (!isProd) {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
@@ -42,7 +39,7 @@ async function startServer(): Promise<void> {
   } else {
     const distDir = path.resolve(process.cwd(), 'dist');
     app.use(express.static(distDir));
-    app.get('*', (_req, res) => {
+    app.use((_req, res) => {
       const indexFile = path.join(distDir, 'index.html');
       if (fs.existsSync(indexFile)) {
         res.sendFile(indexFile);
