@@ -15,7 +15,8 @@ export function Footer() {
               <Logo size="md" showSubtitle />
             </Link>
             <p className="text-sm text-userama-text-strong/85 max-w-xs leading-relaxed">
-              Curadoria de moda feminina contemporânea com cortes limpos, tecidos naturais e atendimento humano via WhatsApp.
+              Curadoria de moda feminina contemporânea com cortes limpos, tecidos naturais e
+              atendimento humano via WhatsApp.
             </p>
           </div>
 
@@ -80,7 +81,7 @@ export function Footer() {
                 <span>WhatsApp</span>
               </a>
               <a
-                href="https://instagram.com/userama"
+                href="https://instagram.com/useramaa_"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Seguir USERAMA no Instagram"
